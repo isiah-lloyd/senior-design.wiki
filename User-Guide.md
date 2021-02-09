@@ -15,4 +15,5 @@ When you are on a website that you wish to have spoken to you, press Ctrl+Shift+
 You can access Better Reader's options by selecting Better Reader's icon on your browser's toolbar, and clicking options.
 
 Voice: Change the voice that is used to speak
+
 Rate: Change the rate of speed the page is spoken to you
