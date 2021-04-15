@@ -1,10 +1,6 @@
 ## Getting Started
 
-Better Reader is a Web Extension for use in Chrome, Firefox, and Microsoft Edge (desktop only). You can download the extension on each of the browsers respective store
-
-Google Chrome: [Inset link when published]
-Mozilla Firefox: [Inset link when published]
-Microsoft Edge: [Inset link when published]
+Better Reader is a Web Extension for use in Chrome, Firefox, and Microsoft Edge (desktop only). 
 
 ## How To Use
 
